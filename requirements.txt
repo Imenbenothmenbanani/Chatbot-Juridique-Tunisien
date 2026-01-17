@@ -1,0 +1,43 @@
+# Modèles et embeddings
+sentence-transformers==2.3.1
+transformers==4.36.2
+torchvision==0.16.2
+# CamemBERT spécifique
+torch==2.1.2
+tokenizers==0.15.0
+
+accelerate==0.26.1
+# Ollama pour Llama
+ollama==0.1.6
+
+# Machine Learning
+scikit-learn==1.3.2
+numpy==1.24.3
+scipy==1.11.4
+tqdm
+
+
+# Visualisation
+matplotlib==3.8.2
+seaborn==0.13.0
+plotly==5.18.0
+
+# Interface Web
+streamlit==1.29.0
+
+# Manipulation de données
+pandas==2.1.4
+
+# Utilitaires
+tqdm==4.66.1
+python-dotenv==1.0.0
+Pillow==10.1.0
+
+# Pour les tests
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# --- NLP & LLM ---
+nltk
+sentencepiece
+protobuf

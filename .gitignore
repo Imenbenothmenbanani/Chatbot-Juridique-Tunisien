@@ -1,0 +1,19 @@
+# Ignorer l'environnement virtuel
+chatbot311/
+venv/
+.env
+
+# Ignorer les fichiers compilés Python
+__pycache__/
+*.pyc
+
+# Ignorer la base de données locale (trop lourd et change tout le temps)
+chroma_db/
+chroma_db_rag/
+
+# Ignorer les backups automatiques (garder juste le JSON principal)
+*_backup_*.json
+
+# Ignorer les clés ou secrets éventuels
+*.key
+token.json
