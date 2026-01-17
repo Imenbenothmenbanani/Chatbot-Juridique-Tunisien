@@ -49,7 +49,11 @@ Le système utilise l'intelligence artificielle pour :
 https://github.com/user-attachments/assets/96f58f06-0581-452d-9b6e-139bd4829f1d
 
 
-**[🔗 Lien direct vers le fichier vidéo (MP4)](Video/vidéo.mp4)**
+**[🔗 Lien direct ve
+
+Uploading Design sans titre.mp4…
+
+rs le fichier vidéo (MP4)](Video/vidéo.mp4)**
 
 *Cliquez sur le bouton ou le lien ci-dessus pour télécharger/voir la démonstration*
 
