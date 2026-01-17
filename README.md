@@ -45,6 +45,10 @@ Le système utilise l'intelligence artificielle pour :
 
 <br>  
 
+
+https://github.com/user-attachments/assets/96f58f06-0581-452d-9b6e-139bd4829f1d
+
+
 **[🔗 Lien direct vers le fichier vidéo (MP4)](Video/vidéo.mp4)**
 
 *Cliquez sur le bouton ou le lien ci-dessus pour télécharger/voir la démonstration*
@@ -52,15 +56,6 @@ Le système utilise l'intelligence artificielle pour :
 </div>
 
 
-### 📝 Comment Ajouter Votre Vidéo
-
-
-2. **Si vous avez une vidéo locale** :
-   - Uploadez-la sur YouTube, Vimeo, ou un autre service
-   - Ou ajoutez un lien direct vers votre fichier vidéo
-
-
-> 💡 **Astuce**: Vous pouvez aussi ajouter un lien direct vers une vidéo hébergée ailleurs ou un GIF animé pour la démonstration.
 
 ---
 
